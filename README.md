@@ -14,30 +14,18 @@ Outside code, I listen to atmospheric black, symphonic black, and brutal death m
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spec-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/spec-light.svg">
-    <img src="assets/spec-dark.svg" alt="Currently learning, languages worked with, and daily OS setup">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+    <img src="assets/stack-dark.svg" alt="Currently learning, languages worked with, and daily OS setup">
   </picture>
 </p>
 
 ### Contact
 
 <p>
-  <a href="https://t.me/mopspashka">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-tg-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/btn-tg-light.svg">
-      <img src="assets/btn-tg-dark.svg" width="224" alt="Telegram @mopspashka">
-    </picture>
-  </a>
+  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/btn-mail-light.svg">
-      <img src="assets/btn-mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com">
-    </picture>
-  </a>
+  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
 ### Projects
@@ -52,9 +40,9 @@ Outside code, I listen to atmospheric black, symphonic black, and brutal death m
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
-    <img src="assets/rule-dark.svg" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="">
   </picture>
 </p>
 
@@ -68,30 +56,18 @@ Outside code, I listen to atmospheric black, symphonic black, and brutal death m
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spec-ru-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/spec-ru-light.svg">
-    <img src="assets/spec-ru-dark.svg" alt="Что изучаю, на чём программировал и чем пользуюсь">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-ru-light.svg">
+    <img src="assets/stack-ru-dark.svg" alt="Что изучаю, на чём программировал и чем пользуюсь">
   </picture>
 </p>
 
 ### Связь
 
 <p>
-  <a href="https://t.me/mopspashka">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-tg-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/btn-tg-light.svg">
-      <img src="assets/btn-tg-dark.svg" width="224" alt="Telegram @mopspashka">
-    </picture>
-  </a>
+  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/btn-mail-light.svg">
-      <img src="assets/btn-mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com">
-    </picture>
-  </a>
+  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
 ### Проекты
