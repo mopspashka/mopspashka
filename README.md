@@ -1,9 +1,6 @@
 [English](#english) · [Русский](#русский)
 
 ---
-
-## English
-
 **Rodion** (`mopspashka` / `Corsar`), developer from Crimea.
 
 I build desktop, mobile, and web applications, backend services, and small games. Among my main projects on GitHub: an offline audio player (**Pyure**), a C2C parcel inspection and anti-fraud system for 5Post (**CargoGuard**), a site about **Windir**, a 2D stealth game (**SHUSH**), and a *Fran Bow*-like game (**Zero-Frequency**).
