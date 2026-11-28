@@ -1,6 +1,15 @@
 [English](#english) · [Русский](#русский)
 
 ---
+
+### Contact
+
+<p>
+  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
+  &nbsp;
+  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
+</p>
+
 **Rodion** (`mopspashka` / `Corsar`), developer from Crimea.
 
 I build desktop, mobile, and web applications, backend services, and small games. Among my main projects on GitHub: an offline audio player (**Pyure**), a C2C parcel inspection and anti-fraud system for 5Post (**CargoGuard**), a site about **Windir**, a 2D stealth game (**SHUSH**), and a *Fran Bow*-like game (**Zero-Frequency**).
@@ -11,14 +20,6 @@ I build desktop, mobile, and web applications, backend services, and small games
     <source media="(prefers-color-scheme: light)" srcset="assets/specs-light.svg">
     <img src="assets/specs-dark.svg" alt="Currently learning, languages worked with, and daily OS setup">
   </picture>
-</p>
-
-### Contact
-
-<p>
-  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
-  &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
 ### Projects
