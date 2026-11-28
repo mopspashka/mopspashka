@@ -39,8 +39,6 @@ I build desktop, mobile, and web applications, backend services, and small games
   </picture>
 </p>
 
-## Русский
-
 **Родион** (`mopspashka` / `Corsar`), разработчик из Крыма.
 
 Делаю десктопные, мобильные и веб-приложения, бэкенд-сервисы и игры. Из основного: сделал оффлайн-аудиоплеер (**Pyure**), систему контроля целостности посылок для 5Post (**CargoGuard**), сайт про группу **Windir**, 2D-стелс игру (**SHUSH**) и игру в духе *Fran Bow* (**Zero-Frequency**).
