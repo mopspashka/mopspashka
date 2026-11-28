@@ -6,7 +6,6 @@
   &nbsp;
   <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
-
 ---
 
 <a id="en"></a>**Rodion** (`mopspashka` / `Corsar`), developer from Crimea.
