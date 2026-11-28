@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="Ключевые направления: разработка, звук и игры">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="Изучаю, на чём программировал и чем пользуюсь">
   <!-- Frame -->
-  <rect x="1" y="1" width="898" height="166" rx="12" fill="#10151d" stroke="#243040" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="174" rx="10" fill="#121411" stroke="#2b3024" stroke-width="1"/>
 
   <!-- Swiss Column Hairlines -->
-  <line x1="300" y1="1" x2="300" y2="167" stroke="#1e2734" stroke-width="1"/>
-  <line x1="600" y1="1" x2="600" y2="167" stroke="#1e2734" stroke-width="1"/>
+  <line x1="300" y1="1" x2="300" y2="175" stroke="#22261d" stroke-width="1"/>
+  <line x1="600" y1="1" x2="600" y2="175" stroke="#22261d" stroke-width="1"/>
 
-  <!-- Top Ice Accent Indicators -->
-  <rect x="24" y="1" width="44" height="2.5" rx="1" fill="#38bdf8"/>
-  <rect x="324" y="1" width="44" height="2.5" rx="1" fill="#7dd3fc" fill-opacity="0.7"/>
-  <rect x="624" y="1" width="44" height="2.5" rx="1" fill="#bae6fd" fill-opacity="0.6"/>
+  <!-- Top Olive & Ochre-Brown Indicators -->
+  <rect x="24" y="1" width="42" height="2.5" rx="1" fill="#8f9e56"/>
+  <rect x="324" y="1" width="42" height="2.5" rx="1" fill="#b0824f"/>
+  <rect x="624" y="1" width="42" height="2.5" rx="1" fill="#778746"/>
 
-  <!-- Column 1: Engineering -->
-  <text x="24" y="34" fill="#7dd3fc" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">01 // РАЗРАБОТКА</text>
-  <text x="24" y="66" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="600">Приложения и веб</text>
-  <text x="24" y="96" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Оффлайн-клиенты, REST API,</text>
-  <text x="24" y="118" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">базы данных и чистый UI.</text>
-  <text x="24" y="146" fill="#64748b" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12">Dart · Python · JS / Vue · C++</text>
+  <!-- Column 1: Learning -->
+  <text x="24" y="34" fill="#9fb063" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">01 // ИЗУЧАЮ</text>
+  <text x="24" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="600">Сейчас в фокусе</text>
+  <text x="24" y="100" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Rust</text>
+  <text x="24" y="125" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">C++</text>
+  <text x="24" y="150" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Консоль Linux</text>
 
-  <!-- Column 2: Sound -->
-  <text x="324" y="34" fill="#7dd3fc" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">02 // ЗВУК И ВКУС</text>
-  <text x="324" y="66" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="600">Hi-Fi и тяжёлая сцена</text>
-  <text x="324" y="96" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Atmospheric &amp; symphonic black,</text>
-  <text x="324" y="118" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">brutal death, lossless и DAP.</text>
-  <text x="324" y="146" fill="#64748b" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12">FLAC · DSD · Windir · libmpv</text>
+  <!-- Column 2: Worked With -->
+  <text x="324" y="34" fill="#c2935e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">02 // ОПЫТ В КОДЕ</text>
+  <text x="324" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="600">На чём писал</text>
+  <text x="324" y="100" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Dart (Flutter) · Python</text>
+  <text x="324" y="125" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">JS · Vue · React · Express</text>
+  <text x="324" y="150" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">GDScript · HTML / CSS · SQL</text>
 
-  <!-- Column 3: Interactive -->
-  <text x="624" y="34" fill="#7dd3fc" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">03 // ИНТЕРАКТИВ</text>
-  <text x="624" y="66" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="600">Мрачные инди-миры</text>
-  <text x="624" y="96" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Сюжетные игры (Fran Bow),</text>
-  <text x="624" y="118" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">2D-стелс и свои редакторы.</text>
-  <text x="624" y="146" fill="#64748b" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12">Godot 4 · GDScript · Pygame</text>
+  <!-- Column 3: Setup -->
+  <text x="624" y="34" fill="#9fb063" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">03 // ЧЕМ ПОЛЬЗУЮСЬ</text>
+  <text x="624" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="600">Устройства и ОС</text>
+  <text x="624" y="100" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Телефон: GrapheneOS</text>
+  <text x="624" y="125" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">ПК: Windows</text>
+  <text x="624" y="150" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">Linux: Debian / Gentoo</text>
 </svg>
