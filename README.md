@@ -1,4 +1,4 @@
-[English](#Rodion) · [Русский](#Родион)
+[English](#en) · [Русский](#ru)
 
 ---
 <p>
@@ -7,7 +7,7 @@
   <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
-**Rodion** (`mopspashka` / `Corsar`), developer from Crimea.
+<a id="en"></a>**Rodion** (`mopspashka` / `Corsar`), developer from Crimea.
 
 I build desktop, mobile, and web applications, backend services, and small games. Among my main projects on GitHub: an offline audio player (**Pyure**), a C2C parcel inspection and anti-fraud system for 5Post (**CargoGuard**), a site about **Windir**, a 2D stealth game (**SHUSH**), and a *Fran Bow*-like game (**Zero-Frequency**).
 
@@ -37,7 +37,7 @@ I build desktop, mobile, and web applications, backend services, and small games
   </picture>
 </p>
 
-**Родион** (`mopspashka` / `Corsar`), разработчик из Крыма.
+<a id="ru"></a>**Родион** (`mopspashka` / `Corsar`), разработчик из Крыма.
 
 Делаю десктопные, мобильные и веб-приложения, бэкенд-сервисы и игры. Из основного: сделал оффлайн-аудиоплеер (**Pyure**), систему контроля целостности посылок для 5Post (**CargoGuard**), сайт про группу **Windir**, 2D-стелс игру (**SHUSH**) и игру в духе *Fran Bow* (**Zero-Frequency**).
 
