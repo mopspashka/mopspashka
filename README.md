@@ -1,9 +1,6 @@
 [English](#english) · [Русский](#русский)
 
 ---
-
-### Contact
-
 <p>
   <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
@@ -50,14 +47,6 @@ I build desktop, mobile, and web applications, backend services, and small games
     <source media="(prefers-color-scheme: light)" srcset="assets/specs-ru-light.svg">
     <img src="assets/specs-ru-dark.svg" alt="Что изучаю, на чём программировал и чем пользуюсь">
   </picture>
-</p>
-
-### Связь
-
-<p>
-  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
-  &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
 ### Проекты
