@@ -1,5 +1,3 @@
-# mopspashka
-
 [English](#english) · [Русский](#русский)
 
 ---
