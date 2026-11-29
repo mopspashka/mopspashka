@@ -15,9 +15,9 @@ I build desktop, mobile, and web applications, backend services, and small games
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/specs-light.svg">
-    <img src="assets/specs-dark.svg" alt="Currently learning, languages worked with, and daily OS setup">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/overview-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/overview-en-light.svg">
+    <img src="assets/overview-en-dark.svg" alt="Currently learning, technical stack, and platforms">
   </picture>
 </p>
 
@@ -39,9 +39,9 @@ I build desktop, mobile, and web applications, backend services, and small games
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/specs-ru-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/specs-ru-light.svg">
-    <img src="assets/specs-ru-dark.svg" alt="Что изучаю, на чём программировал и чем пользуюсь">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/overview-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/overview-ru-light.svg">
+    <img src="assets/overview-ru-dark.svg" alt="Изучаемые технологии, опыт разработки и рабочая среда">
   </picture>
 </p>
 

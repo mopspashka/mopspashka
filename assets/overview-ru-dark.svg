@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="198" viewBox="0 0 960 198" role="img" aria-label="Изучаемые технологии, опыт разработки и рабочая среда">
+  <!-- Frame -->
+  <rect x="1" y="1" width="958" height="196" rx="10" fill="#121411" stroke="#2b3024" stroke-width="1"/>
+
+  <!-- Column Hairlines -->
+  <line x1="320" y1="1" x2="320" y2="197" stroke="#22261d" stroke-width="1"/>
+  <line x1="640" y1="1" x2="640" y2="197" stroke="#22261d" stroke-width="1"/>
+
+  <!-- Top Accent Indicators -->
+  <rect x="24" y="1" width="46" height="2.5" rx="1" fill="#8f9e56"/>
+  <rect x="344" y="1" width="46" height="2.5" rx="1" fill="#b0824f"/>
+  <rect x="664" y="1" width="46" height="2.5" rx="1" fill="#778746"/>
+
+  <!-- Column 1: Learning -->
+  <text x="24" y="34" fill="#9fb063" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">01 · ИЗУЧЕНИЕ</text>
+  <text x="24" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600">Изучаемые технологии</text>
+  <text x="24" y="98" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Rust</text>
+  <text x="24" y="122" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">C++</text>
+  <text x="24" y="146" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Консоль Linux</text>
+
+  <!-- Column 2: Experience -->
+  <text x="344" y="34" fill="#c2935e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">02 · ОПЫТ РАЗРАБОТКИ</text>
+  <text x="344" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600">Технологии и языки</text>
+  <text x="344" y="98" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Dart (Flutter) · Python</text>
+  <text x="344" y="122" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">JS · Vue · React · Express</text>
+  <text x="344" y="146" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">GDScript · HTML / CSS · SQL</text>
+
+  <!-- Column 3: Environment -->
+  <text x="664" y="34" fill="#9fb063" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">03 · СРЕДА РАБОТЫ</text>
+  <text x="664" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600">Платформы и ОС</text>
+  <text x="664" y="98" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Телефон: Google Pixel (GrapheneOS)</text>
+  <text x="664" y="122" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">ПК: Windows / Linux</text>
+  <text x="664" y="146" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Дистрибутивы: Fedora, Arch,</text>
+  <text x="664" y="170" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Gentoo, Manjaro, Ubuntu, Debian</text>
+</svg>
