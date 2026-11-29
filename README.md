@@ -27,7 +27,7 @@ I build desktop, mobile, and web applications, backend services, and small games
 | :--- | :--- | :--- |
 | [**Pyure**](https://github.com/mopspashka/Pyure) | Offline audio player (`FLAC`, `ALAC`, `DSD`) for Android, Windows & Linux + online search | Flutter · libmpv |
 | [**CargoGuard**](https://github.com/mopspashka/CargoGuard) | C2C anti-fraud and parcel integrity escrow system for 5Post deliveries | JS · Python API |
-| [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) | Dark narrative game in the spirit of *Fran Bow* | Godot 4 · GDScript |
+| [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) | Dark narrative game in the spirit of *Fran Bow* | Unity · C# |
 | [**SHUSH**](https://github.com/mopspashka/SHUSH) | 2D stealth game with guard vision cones, sound detection & level editor | Python · Pygame |
 | [**windir2025**](https://github.com/mopspashka/windir2025) | Website about the Norwegian metal band Windir | Express · EJS · CSS |
 
@@ -51,6 +51,6 @@ I build desktop, mobile, and web applications, backend services, and small games
 | :--- | :--- | :--- |
 | [**Pyure**](https://github.com/mopspashka/Pyure) | Оффлайн-аудиоплеер (`FLAC`, `ALAC`, `DSD`) для Android, Windows и Linux + онлайн-поиск | Flutter · libmpv |
 | [**CargoGuard**](https://github.com/mopspashka/CargoGuard) | C2C-система контроля целостности и антифрода для доставок 5Post | JS · Python API |
-| [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) | Мрачная сюжетная игра в духе *Fran Bow* | Godot 4 · GDScript |
+| [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) | Мрачная сюжетная игра в духе *Fran Bow* | Unity · C# |
 | [**SHUSH**](https://github.com/mopspashka/SHUSH) | 2D стелс-игра со зрением охраны, реакцией на шум и редактором уровней | Python · Pygame |
 | [**windir2025**](https://github.com/mopspashka/windir2025) | Сайт про норвежскую метал-группу Windir | Express · EJS · CSS |
