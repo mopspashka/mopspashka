@@ -6,6 +6,7 @@
   &nbsp;
   <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
+
 ---
 
 <a id="en"></a>**Rodion** (`mopspashka` / `Corsar`), developer from Crimea.
@@ -30,13 +31,7 @@ I build desktop, mobile, and web applications, backend services, and small games
 | [**SHUSH**](https://github.com/mopspashka/SHUSH) | 2D stealth game with guard vision cones, sound detection & level editor | Python · Pygame |
 | [**windir2025**](https://github.com/mopspashka/windir2025) | Website about the Norwegian metal band Windir | Express · EJS · CSS |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-    <img src="assets/divider-dark.svg" alt="">
-  </picture>
-</p>
+---
 
 <a id="ru"></a>**Родион** (`mopspashka` / `Corsar`), разработчик из Крыма.
 
