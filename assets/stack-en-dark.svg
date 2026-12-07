@@ -1,10 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="418" height="172" viewBox="0 0 418 172" role="img" aria-label="Technical stack">
-  <rect x="1" y="1" width="416" height="170" rx="0" fill="#121411" stroke="#2b3024" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="596" height="168" viewBox="0 0 596 168" role="img" aria-label="Technical stack">
+  <rect x="1" y="1" width="594" height="166" rx="0" fill="#121411" stroke="#2b3024" stroke-width="1"/>
   <rect x="24" y="1" width="46" height="2.5" rx="0" fill="#b0824f"/>
 
-  <text x="24" y="34" fill="#c2935e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">02 · EXPERIENCE</text>
-  <text x="24" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600">Technical Stack</text>
-  <text x="24" y="98" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Dart (Flutter) · Python · C# (Unity)</text>
-  <text x="24" y="122" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">JS · Vue · React · Express</text>
-  <text x="24" y="146" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">HTML / CSS · SQL</text>
+  <text x="24" y="32" fill="#c2935e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">02 · TECHNICAL STACK</text>
+
+  <text x="24" y="66" fill="#8f9584" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">LANG</text>
+  <text x="86" y="66" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Dart · Python · JS · C# · SQL</text>
+
+  <text x="24" y="92" fill="#8f9584" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">APPS</text>
+  <text x="86" y="92" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Flutter · Node.js · Express · Vue · React</text>
+
+  <text x="24" y="118" fill="#8f9584" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">GAME</text>
+  <text x="86" y="118" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Unity · Pygame</text>
+
+  <text x="24" y="144" fill="#8f9584" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">DATA</text>
+  <text x="86" y="144" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">PostgreSQL · MongoDB · Docker</text>
 </svg>

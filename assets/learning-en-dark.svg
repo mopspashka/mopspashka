@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="418" height="172" viewBox="0 0 418 172" role="img" aria-label="Currently learning">
-  <rect x="1" y="1" width="416" height="170" rx="0" fill="#121411" stroke="#2b3024" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="168" viewBox="0 0 240 168" role="img" aria-label="Learning: Rust">
+  <rect x="1" y="1" width="238" height="166" rx="0" fill="#121411" stroke="#2b3024" stroke-width="1"/>
   <rect x="24" y="1" width="46" height="2.5" rx="0" fill="#b0824f"/>
 
-  <text x="24" y="34" fill="#c2935e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">01 · LEARNING</text>
-  <text x="24" y="66" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600">Currently Learning</text>
-  <text x="24" y="98" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Rust</text>
-  <text x="24" y="122" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">C++</text>
-  <text x="24" y="146" fill="#9ca18e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Linux CLI</text>
+  <text x="24" y="32" fill="#c2935e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">01 · LEARNING</text>
+  <text x="24" y="66" fill="#cdd1c3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Rust</text>
 </svg>
