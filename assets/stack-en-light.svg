@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="596" height="168" viewBox="0 0 596 168" role="img" aria-label="Technical stack">
   <rect x="1" y="1" width="594" height="166" rx="0" fill="#f5f6ef" stroke="#cfd4c3" stroke-width="1"/>
-  <rect x="24" y="1" width="46" height="2.5" rx="0" fill="#7c542b"/>
+  <rect x="24" y="1" width="166" height="2.5" rx="0" fill="#7c542b"/>
 
   <text x="24" y="32" fill="#7c542b" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">02 · TECHNICAL STACK</text>
 
@@ -14,5 +14,5 @@
   <text x="86" y="118" fill="#2c3024" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Unity · Pygame</text>
 
   <text x="24" y="144" fill="#6b725e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">DATA</text>
-  <text x="86" y="144" fill="#5a604e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">PostgreSQL · MongoDB · Docker</text>
+  <text x="86" y="144" fill="#2c3024" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">PostgreSQL · MongoDB · Docker</text>
 </svg>
