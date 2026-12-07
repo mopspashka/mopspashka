@@ -23,7 +23,7 @@ Generalist developer who learns by building - from cross-platform apps and anti-
   </picture>
 </p>
 
-### Currently Working On
+**Currently Working On**
 
 - [Zero-Frequency](https://github.com/mopspashka/Zero-Frequency)
 - [HUSH](https://github.com/mopspashka/SHUSH)
