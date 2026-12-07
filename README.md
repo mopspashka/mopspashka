@@ -1,16 +1,14 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="840" alt="Rodion (mopspashka / Corsar) — Software Developer">
-  </picture>
-</p>
-
 <p>
   <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
   <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
+
+---
+
+**Rodion** (`mopspashka` / `Corsar`), software developer.
+
+I build cross-platform desktop and mobile apps, web applications, backend services, and indie games.
 
 <p align="center">
   <picture>
