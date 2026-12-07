@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="242" height="168" viewBox="0 0 242 168" role="img" aria-label="Learning: Rust">
-  <rect x="0.5" y="0.5" width="241" height="167" rx="0" fill="#f5f6ef" stroke="#cfd4c3" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="241" height="2.5" rx="0" fill="#7c542b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="57" viewBox="0 0 680 46" role="img" aria-label="Learning: Rust">
+  <rect x="0.5" y="0.5" width="679" height="45" rx="0" fill="#f5f6ef" stroke="#cfd4c3" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="679" height="2" rx="0" fill="#7c542b"/>
 
-  <text x="24" y="32" fill="#7c542b" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">LEARNING</text>
-
-  <text x="24" y="66" fill="#6b725e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">LANG</text>
-  <text x="86" y="66" fill="#2c3024" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Rust</text>
+  <text x="24" y="28" fill="#7c542b" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">LEARNING</text>
+  <line x1="126" y1="14" x2="126" y2="33" stroke="#cfd4c3" stroke-width="1"/>
+  <text x="144" y="28" fill="#6b725e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">LANG</text>
+  <text x="200" y="28" fill="#2c3024" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14">Rust</text>
 </svg>

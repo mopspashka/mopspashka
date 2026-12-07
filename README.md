@@ -12,14 +12,15 @@ Generalist developer who learns by building - from cross-platform apps and anti-
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-en-dark.svg?v=8">
-    <source media="(prefers-color-scheme: light)" srcset="assets/learning-en-light.svg?v=8">
-    <img src="assets/learning-en-dark.svg?v=8" width="242" alt="Currently learning">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-en-dark.svg?v=9">
+    <source media="(prefers-color-scheme: light)" srcset="assets/learning-en-light.svg?v=9">
+    <img src="assets/learning-en-dark.svg?v=9" width="846" alt="Currently learning">
   </picture>
+  <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg?v=8">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-en-light.svg?v=8">
-    <img src="assets/stack-en-dark.svg?v=8" width="600" alt="Technical stack">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg?v=9">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-en-light.svg?v=9">
+    <img src="assets/stack-en-dark.svg?v=9" width="846" alt="Technical stack">
   </picture>
 </p>
 
