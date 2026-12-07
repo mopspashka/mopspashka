@@ -8,7 +8,7 @@
 
 **Rodion** (`mopspashka` / `Corsar`)
 
-Generalist developer who learns by building — from cross-platform apps and anti-fraud systems to indie games. Drawn to complex problems, game dev, and cybersecurity.
+Generalist developer who learns by building - from cross-platform apps and anti-fraud systems to indie games. Drawn to complex problems, game dev, and cybersecurity.
 
 <p align="center">
   <picture>
@@ -25,5 +25,5 @@ Generalist developer who learns by building — from cross-platform apps and ant
 
 ### Currently Working On
 
-- [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) — dark 2D narrative horror quest in Unity
-- [**SHUSH**](https://github.com/mopspashka/SHUSH) — 2D top-down stealth heist game in Python & Pygame
+- [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency)
+- [**SHUSH**](https://github.com/mopspashka/SHUSH)
