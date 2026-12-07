@@ -3,5 +3,5 @@
   <rect x="1" y="10" width="2.5" height="22" rx="1" fill="#8f9e56"/>
   <path d="M 18 21 L 31 15 L 28.5 27 L 24 23.5 L 22 26 L 22 22 L 28 17.5 L 20.5 21.5 Z" fill="#9fb063"/>
   <text x="44" y="25" fill="#eceee6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Telegram</text>
-  <text x="208" y="25" text-anchor="end" fill="#c2935e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">@mopspashka</text>
+  <text x="208" y="25" text-anchor="end" fill="#9fb063" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">@mopspashka</text>
 </svg>
