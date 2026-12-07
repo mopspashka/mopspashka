@@ -9,15 +9,20 @@
 
 ---
 
-<a id="en"></a>**Rodion** (`mopspashka` / `Corsar`), developer from Crimea.
+<a id="en"></a>**Rodion** (`mopspashka` / `Corsar`), software developer.
 
-I build desktop, mobile, and web applications, backend services, and small games. Among my main projects on GitHub: an offline audio player (**Pyure**), a C2C parcel inspection and anti-fraud system for 5Post (**CargoGuard**), a site about **Windir**, a 2D stealth game (**SHUSH**), and a *Fran Bow*-like game (**Zero-Frequency**).
+I build cross-platform desktop and mobile apps, web applications, backend services, and indie games.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/overview-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/overview-en-light.svg">
-    <img src="assets/overview-en-dark.svg" alt="Currently learning, technical stack, and platforms">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/learning-en-light.svg">
+    <img src="assets/learning-en-dark.svg" width="360" alt="Currently learning">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-en-light.svg">
+    <img src="assets/stack-en-dark.svg" width="360" alt="Technical stack">
   </picture>
 </p>
 
@@ -33,15 +38,20 @@ I build desktop, mobile, and web applications, backend services, and small games
 
 ---
 
-<a id="ru"></a>**Родион** (`mopspashka` / `Corsar`), разработчик из Крыма.
+<a id="ru"></a>**Родион** (`mopspashka` / `Corsar`), разработчик.
 
-Делаю десктопные, мобильные и веб-приложения, бэкенд-сервисы и игры. Из основного: сделал оффлайн-аудиоплеер (**Pyure**), систему контроля целостности посылок для 5Post (**CargoGuard**), сайт про группу **Windir**, 2D-стелс игру (**SHUSH**) и игру в духе *Fran Bow* (**Zero-Frequency**).
+Делаю кроссплатформенные десктопные и мобильные приложения, веб-сервисы, бэкенд и инди-игры.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/overview-ru-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/overview-ru-light.svg">
-    <img src="assets/overview-ru-dark.svg" alt="Изучаемые технологии, опыт разработки и рабочая среда">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/learning-ru-light.svg">
+    <img src="assets/learning-ru-dark.svg" width="360" alt="Изучаемые технологии">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-ru-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-ru-light.svg">
+    <img src="assets/stack-ru-dark.svg" width="360" alt="Технологии и языки">
   </picture>
 </p>
 
@@ -49,7 +59,7 @@ I build desktop, mobile, and web applications, backend services, and small games
 
 | Проект | О чём | Стек |
 | :--- | :--- | :--- |
-| [**Pyure**](https://github.com/mopspashka/Pyure) | Оффлайн-аудиоплеер (`FLAC`, `ALAC`, `DSD`) для Android, Windows и Linux + онлайн-поиск | Flutter · libmpv |
+| [**Pyure**](https://github.com/mopspashka/Pyure) | Офлайн-аудиоплеер (`FLAC`, `ALAC`, `DSD`) для Android, Windows и Linux + онлайн-поиск | Flutter · libmpv |
 | [**CargoGuard**](https://github.com/mopspashka/CargoGuard) | C2C-система контроля целостности и антифрода для доставок 5Post | JS · Python API |
 | [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) | Мрачная сюжетная игра в духе *Fran Bow* | Unity · C# |
 | [**SHUSH**](https://github.com/mopspashka/SHUSH) | 2D стелс-игра со зрением охраны, реакцией на шум и редактором уровней | Python · Pygame |
