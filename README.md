@@ -6,9 +6,9 @@
 
 ---
 
-**Rodion** (`mopspashka` / `Corsar`), software developer.
+**Rodion** (`mopspashka` / `Corsar`)
 
-I build cross-platform desktop and mobile apps, web applications, backend services, and indie games.
+Generalist developer who learns by building — from cross-platform apps and anti-fraud systems to indie games. Drawn to complex problems, game dev, and cybersecurity.
 
 <p align="center">
   <picture>
