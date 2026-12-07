@@ -1,7 +1,7 @@
 <p>
-  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg?v=2"><img src="assets/tg-dark.svg?v=2" width="224" alt="Telegram @mopspashka"></picture></a>
+  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg?v=6"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg?v=6"><img src="assets/tg-dark.svg?v=6" width="224" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg?v=2"><img src="assets/mail-dark.svg?v=2" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
+  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg?v=6"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg?v=6"><img src="assets/mail-dark.svg?v=6" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
 ---
@@ -12,14 +12,14 @@ Generalist developer who learns by building — from cross-platform apps and ant
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-en-dark.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="assets/learning-en-light.svg?v=5">
-    <img src="assets/learning-en-dark.svg?v=5" width="240" alt="Currently learning">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-en-dark.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="assets/learning-en-light.svg?v=6">
+    <img src="assets/learning-en-dark.svg?v=6" width="240" alt="Currently learning">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-en-light.svg?v=5">
-    <img src="assets/stack-en-dark.svg?v=5" width="596" alt="Technical stack">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-en-light.svg?v=6">
+    <img src="assets/stack-en-dark.svg?v=6" width="596" alt="Technical stack">
   </picture>
 </p>
 
