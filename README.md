@@ -1,17 +1,16 @@
-[English](#en) · [Русский](#ru)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-dark.svg" width="840" alt="Rodion (mopspashka / Corsar) — Software Developer">
+  </picture>
+</p>
 
----
 <p>
   <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg"><img src="assets/tg-dark.svg" width="224" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
   <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg"><img src="assets/mail-dark.svg" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
-
----
-
-<a id="en"></a>**Rodion** (`mopspashka` / `Corsar`), software developer.
-
-I build cross-platform desktop and mobile apps, web applications, backend services, and indie games.
 
 <p align="center">
   <picture>
@@ -26,21 +25,7 @@ I build cross-platform desktop and mobile apps, web applications, backend servic
   </picture>
 </p>
 
----
+### Currently Working On
 
-<a id="ru"></a>**Родион** (`mopspashka` / `Corsar`), разработчик.
-
-Делаю кроссплатформенные десктопные и мобильные приложения, веб-сервисы, бэкенд и инди-игры.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-ru-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/learning-ru-light.svg">
-    <img src="assets/learning-ru-dark.svg" width="418" alt="Изучаемые технологии">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-ru-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-ru-light.svg">
-    <img src="assets/stack-ru-dark.svg" width="418" alt="Технологии и языки">
-  </picture>
-</p>
+- [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) — dark 2D narrative horror quest in Unity
+- [**SHUSH**](https://github.com/mopspashka/SHUSH) — 2D top-down stealth heist game in Python & Pygame
