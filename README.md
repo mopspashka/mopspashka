@@ -12,9 +12,9 @@ Generalist developer who learns by building - from cross-platform apps and anti-
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg?v=3">
-    <img src="assets/skills-dark.svg?v=3" width="846" alt="Learning Rust and Technical Stack">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg?v=4">
+    <img src="assets/skills-dark.svg?v=4" width="846" alt="Learning Rust and Technical Stack">
   </picture>
 </p>
 

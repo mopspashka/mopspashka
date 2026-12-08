@@ -14,13 +14,13 @@
   <text x="270" y="32" fill="#aeb4be" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">TECHNICAL STACK</text>
 
   <text x="270" y="66" fill="#777d87" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">LANG</text>
-  <text x="332" y="66" fill="#d8dce2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Dart / Python / JS / C# / HTML / CSS / SQL</text>
+  <text x="332" y="66" fill="#d8dce2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Dart / Python / JS / GDScript / HTML / CSS / SQL</text>
 
   <text x="270" y="92" fill="#777d87" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">APPS</text>
   <text x="332" y="92" fill="#d8dce2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Flutter / Node.js / Express / Vue / React / EJS</text>
 
   <text x="270" y="118" fill="#777d87" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">GAME</text>
-  <text x="332" y="118" fill="#d8dce2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Unity / Godot / Pygame</text>
+  <text x="332" y="118" fill="#d8dce2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Godot / Pygame</text>
 
   <text x="270" y="144" fill="#777d87" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">DATA</text>
   <text x="332" y="144" fill="#d8dce2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">PostgreSQL / MongoDB / Docker</text>
