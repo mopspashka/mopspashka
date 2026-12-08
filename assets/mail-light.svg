@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="310" height="42" viewBox="0 0 310 42" role="img" aria-label="Email denratnegeiten@tutamail.com">
-  <rect x="1" y="1" width="308" height="40" rx="0" fill="#f5f6ef" stroke="#cfd4c3" stroke-width="1"/>
-  <rect x="1" y="1" width="2.5" height="40" rx="0" fill="#556629"/>
-  <rect x="17" y="15.5" width="14" height="11" rx="0" fill="none" stroke="#556629" stroke-width="1.3"/>
-  <path d="M 18 16.5 L 24 21.5 L 30 16.5" fill="none" stroke="#556629" stroke-width="1.3"/>
-  <text x="42" y="25" fill="#1b1e16" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Email</text>
-  <text x="294" y="25" text-anchor="end" fill="#556629" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11">denratnegeiten@tutamail.com</text>
+  <rect x="1" y="1" width="308" height="40" rx="0" fill="#f4f5f7" stroke="#d0d4dc" stroke-width="1"/>
+  <rect x="1" y="1" width="2.5" height="40" rx="0" fill="#5c6370"/>
+  <rect x="17" y="15.5" width="14" height="11" rx="0" fill="none" stroke="#4b525e" stroke-width="1.3"/>
+  <path d="M 18 16.5 L 24 21.5 L 30 16.5" fill="none" stroke="#4b525e" stroke-width="1.3"/>
+  <text x="42" y="25" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Email</text>
+  <text x="294" y="25" text-anchor="end" fill="#4b525e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11">denratnegeiten@tutamail.com</text>
 </svg>
