@@ -6,7 +6,7 @@
 
 ---
 
-**Rodion** (`mopspashka` / `Corsar`)
+**Rodion** (`Corsar`)
 
 Generalist developer who learns by building - from cross-platform apps and anti-fraud systems to indie games. Drawn to complex problems, game dev, and cybersecurity.
 
