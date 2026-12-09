@@ -6,9 +6,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/studio-board-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="assets/studio-board-light.svg?v=2">
-    <img src="assets/studio-board-dark.svg?v=2" width="846" alt="Rodion (Corsar) — Profile Overview and Technical Stack">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/studio-board-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="assets/studio-board-light.svg?v=3">
+    <img src="assets/studio-board-dark.svg?v=3" width="846" alt="Rodion (Corsar) — Profile Overview and Technical Stack">
   </picture>
 </p>
 

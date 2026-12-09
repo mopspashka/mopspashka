@@ -25,7 +25,7 @@
 
   <!-- Upper Right: Quiet Bio -->
   <text x="272" y="65" fill="#262a32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Generalist developer who learns by building — from cross-platform</text>
-  <text x="272" y="87" fill="#5e6573" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">apps and anti-fraud systems to indie games and cybersecurity.</text>
+  <text x="272" y="87" fill="#262a32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">apps and anti-fraud systems to indie games and cybersecurity.</text>
 
   <!-- Lower Left: Learning -->
   <text x="22" y="132" fill="#737985" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.5">LEARNING</text>
@@ -55,5 +55,5 @@
   <!-- Row 4: DATA -->
   <rect x="272" y="250" width="48" height="20" fill="#eceef2" stroke="#cfd4dc" stroke-width="1"/>
   <text x="296" y="263.5" text-anchor="middle" fill="#4f5561" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">DATA</text>
-  <text x="334" y="264.5" fill="#3a404c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">PostgreSQL / MongoDB / Docker</text>
+  <text x="334" y="264.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">PostgreSQL / MongoDB / Docker</text>
 </svg>
