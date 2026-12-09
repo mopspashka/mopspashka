@@ -49,7 +49,7 @@
   <!-- Row 3: GAME -->
   <rect x="272" y="215" width="48" height="20" fill="#eceef2" stroke="#cfd4dc" stroke-width="1"/>
   <text x="296" y="228.5" text-anchor="middle" fill="#4f5561" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">GAME</text>
-  <text x="334" y="229.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Godot / Pygame</text>
+  <text x="334" y="229.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Unity / Godot / Pygame</text>
   <line x1="272" y1="243" x2="824" y2="243" stroke="#e4e7ec" stroke-width="1"/>
 
   <!-- Row 4: DATA -->
