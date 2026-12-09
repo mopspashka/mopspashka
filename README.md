@@ -1,24 +1,26 @@
-<p>
-  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tg-dark.svg?v=7"><source media="(prefers-color-scheme: light)" srcset="assets/tg-light.svg?v=7"><img src="assets/tg-dark.svg?v=7" width="224" alt="Telegram @mopspashka"></picture></a>
-  &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg?v=7"><source media="(prefers-color-scheme: light)" srcset="assets/mail-light.svg?v=7"><img src="assets/mail-dark.svg?v=7" width="310" alt="Email denratnegeiten@tutamail.com"></picture></a>
-</p>
-
----
-
-**Rodion** (`Corsar`)
-
-Generalist developer who learns by building - from cross-platform apps and anti-fraud systems to indie games. Drawn to complex problems, game dev, and cybersecurity.
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg?v=4">
-    <img src="assets/skills-dark.svg?v=4" width="846" alt="Learning Rust and Technical Stack">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hifi-header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hifi-header-light.svg">
+    <img src="assets/hifi-header-dark.svg" width="846" alt="Rodion (Corsar) — Generalist Developer">
   </picture>
 </p>
 
-**Currently Working On**
+<p>
+  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hifi-tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hifi-tg-light.svg"><img src="assets/hifi-tg-dark.svg" width="246" alt="Telegram @mopspashka"></picture></a>
+  &nbsp;
+  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hifi-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hifi-mail-light.svg"><img src="assets/hifi-mail-dark.svg" width="324" alt="Email denratnegeiten@tutamail.com"></picture></a>
+</p>
 
-[Zero-Frequency](https://github.com/mopspashka/Zero-Frequency)<br>
-[SHUSH](https://github.com/mopspashka/SHUSH)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hifi-spec-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hifi-spec-light.svg">
+    <img src="assets/hifi-spec-dark.svg" width="846" alt="Learning Rust, Cybersecurity, and Technical Specification">
+  </picture>
+</p>
+
+### On The Workbench
+
+- [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) — dark 2D narrative horror quest
+- [**SHUSH**](https://github.com/mopspashka/SHUSH) — 2D top-down stealth heist game in Python & Pygame
