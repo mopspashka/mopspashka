@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="246" height="44" viewBox="0 0 246 44" role="img" aria-label="Telegram @mopspashka">
-  <rect x="0.5" y="0.5" width="245" height="43" rx="0" fill="#121316" stroke="#30343c" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="3" height="43" rx="0" fill="#dfe3ea"/>
-  <path d="M 19 22 L 32 16 L 29.5 28 L 25 24.5 L 23 27 L 23 23 L 29 18.5 L 21.5 22.5 Z" fill="#cfd4dc"/>
-  <text x="44" y="26" fill="#f2f4f8" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">TG</text>
-  <line x1="70" y1="13" x2="70" y2="31" stroke="#2c3038" stroke-width="1"/>
-  <text x="230" y="26" text-anchor="end" fill="#aeb4be" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">@mopspashka</text>
-</svg>
