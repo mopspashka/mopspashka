@@ -1,26 +1,26 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hifi-header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hifi-header-light.svg">
-    <img src="assets/hifi-header-dark.svg" width="846" alt="Rodion (Corsar) — Generalist Developer">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mono-hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/mono-hero-light.svg">
+    <img src="assets/mono-hero-dark.svg" width="846" alt="Rodion (Corsar) — Generalist Developer">
   </picture>
 </p>
 
 <p>
-  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hifi-tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hifi-tg-light.svg"><img src="assets/hifi-tg-dark.svg" width="246" alt="Telegram @mopspashka"></picture></a>
+  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mono-tg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mono-tg-light.svg"><img src="assets/mono-tg-dark.svg" width="246" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hifi-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hifi-mail-light.svg"><img src="assets/hifi-mail-dark.svg" width="324" alt="Email denratnegeiten@tutamail.com"></picture></a>
+  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mono-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mono-mail-light.svg"><img src="assets/mono-mail-dark.svg" width="328" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hifi-spec-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hifi-spec-light.svg">
-    <img src="assets/hifi-spec-dark.svg" width="846" alt="Learning Rust, Cybersecurity, and Technical Specification">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mono-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/mono-stack-light.svg">
+    <img src="assets/mono-stack-dark.svg" width="846" alt="Learning Rust, Cybersecurity, and Technical Stack Matrix">
   </picture>
 </p>
 
-### On The Workbench
+**Currently Working On**
 
-- [**Zero-Frequency**](https://github.com/mopspashka/Zero-Frequency) — dark 2D narrative horror quest
-- [**SHUSH**](https://github.com/mopspashka/SHUSH) — 2D top-down stealth heist game in Python & Pygame
+[Zero-Frequency](https://github.com/mopspashka/Zero-Frequency)<br>
+[SHUSH](https://github.com/mopspashka/SHUSH)

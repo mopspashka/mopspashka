@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="218" viewBox="0 0 846 218" role="img" aria-label="Learning Rust, Cybersecurity, and Technical Stack Matrix">
+  <!-- Unified Swiss Grid Plate -->
+  <rect x="0.5" y="0.5" width="845" height="217" rx="0" fill="#f5f6f8" stroke="#c8cdd6" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="845" height="2.5" rx="0" fill="#181a1f"/>
+
+  <!-- Top Header Bar -->
+  <rect x="1" y="3" width="844" height="32" fill="#ebedf1"/>
+  <line x1="1" y1="35" x2="845" y2="35" stroke="#cfd4dc" stroke-width="1"/>
+  <line x1="252" y1="3" x2="252" y2="217" stroke="#cfd4dc" stroke-width="1"/>
+
+  <!-- Column Headers -->
+  <text x="20" y="23" fill="#181a1f" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">A // LEARNING</text>
+  <text x="272" y="23" fill="#181a1f" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">B // TECHNICAL STACK</text>
+  <text x="826" y="23" text-anchor="end" fill="#737985" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">04 GROUPS</text>
+
+  <!-- Left Column: Learning & Next -->
+  <text x="20" y="62" fill="#737985" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">ACTIVE LANG</text>
+  <text x="20" y="92" fill="#14161a" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700">Rust</text>
+
+  <!-- Monochrome Progress Blocks -->
+  <rect x="20" y="104" width="22" height="5" fill="#181a1f"/>
+  <rect x="46" y="104" width="22" height="5" fill="#181a1f"/>
+  <rect x="72" y="104" width="22" height="5" fill="#5e6573"/>
+  <rect x="98" y="104" width="22" height="5" fill="#d8dce3"/>
+  <rect x="124" y="104" width="22" height="5" fill="#d8dce3"/>
+
+  <line x1="1" y1="128" x2="252" y2="128" stroke="#d9dde4" stroke-width="1"/>
+
+  <text x="20" y="152" fill="#737985" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">NEXT TRACK</text>
+  <text x="20" y="178" fill="#181a1f" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700">Cybersecurity</text>
+  <text x="20" y="198" fill="#6f7582" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="0.6">Systems · Networks · Sec</text>
+
+  <!-- Right Column: Stack Matrix -->
+  <!-- Row 1: LANG -->
+  <rect x="272" y="54" width="54" height="22" fill="#181a1f"/>
+  <text x="299" y="69" text-anchor="middle" fill="#f5f6f8" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">LANG</text>
+  <text x="342" y="70" fill="#14161a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Dart / Python / JS / GDScript / HTML / CSS / SQL</text>
+  <line x1="252" y1="88" x2="845" y2="88" stroke="#dfe2e8" stroke-width="1"/>
+
+  <!-- Row 2: APPS -->
+  <rect x="272" y="98" width="54" height="22" fill="#e6e9ef" stroke="#c0c6d0" stroke-width="1"/>
+  <text x="299" y="113" text-anchor="middle" fill="#181a1f" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">APPS</text>
+  <text x="342" y="114" fill="#272b33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Flutter / Node.js / Express / Vue / React / EJS</text>
+  <line x1="252" y1="132" x2="845" y2="132" stroke="#dfe2e8" stroke-width="1"/>
+
+  <!-- Row 3: GAME -->
+  <rect x="272" y="142" width="54" height="22" fill="#e6e9ef" stroke="#c0c6d0" stroke-width="1"/>
+  <text x="299" y="157" text-anchor="middle" fill="#181a1f" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">GAME</text>
+  <text x="342" y="158" fill="#272b33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Godot / Pygame</text>
+  <line x1="252" y1="176" x2="845" y2="176" stroke="#dfe2e8" stroke-width="1"/>
+
+  <!-- Row 4: DATA -->
+  <rect x="272" y="186" width="54" height="22" fill="#e6e9ef" stroke="#c0c6d0" stroke-width="1"/>
+  <text x="299" y="201" text-anchor="middle" fill="#4f5561" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">DATA</text>
+  <text x="342" y="202" fill="#3a404c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">PostgreSQL / MongoDB / Docker</text>
+</svg>
