@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="224" height="42" viewBox="0 0 224 42" role="img" aria-label="Telegram @mopspashka">
-  <rect x="1" y="1" width="222" height="40" rx="0" fill="#121316" stroke="#2a2d33" stroke-width="1"/>
-  <rect x="1" y="1" width="2.5" height="40" rx="0" fill="#9aa1ac"/>
-  <path d="M 18 21 L 31 15 L 28.5 27 L 24 23.5 L 22 26 L 22 22 L 28 17.5 L 20.5 21.5 Z" fill="#aeb4be"/>
-  <text x="44" y="25" fill="#e6e8ec" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Telegram</text>
-  <text x="208" y="25" text-anchor="end" fill="#aeb4be" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">@mopspashka</text>
-</svg>
