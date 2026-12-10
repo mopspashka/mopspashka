@@ -7,6 +7,7 @@
   <rect x="1" y="1" width="247" height="2" fill="#9ea6b2"/>
   <rect x="248" y="1" width="597" height="2" fill="#ba9672" opacity="0.8"/>
   <line x1="1" y1="31" x2="845" y2="31" stroke="#25282e" stroke-width="1"/>
+  <text x="20" y="20" fill="#a8b0bc" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">GENERALIST · BUILDER</text>
   <text x="826" y="20" text-anchor="end" fill="#7d838d" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">APPS · SYSTEMS · GAMES</text>
 
   <!-- Corner Marks -->
