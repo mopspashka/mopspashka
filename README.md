@@ -12,6 +12,6 @@
   </picture>
 </p>
 
-*Currently Working On*
+**Currently Working On**<br>
 [Zero-Frequency](https://github.com/mopspashka/Zero-Frequency)<br>
 [SHUSH](https://github.com/mopspashka/SHUSH)
