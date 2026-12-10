@@ -38,13 +38,13 @@
 
   <!-- Row 1: LANG -->
   <rect x="272" y="145" width="48" height="20" fill="#ebefee" stroke="#cbd3d1" stroke-width="1"/>
-  <text x="296" y="158.5" text-anchor="middle" fill="#466b63" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">LANG</text>
+  <text x="296" y="158.5" text-anchor="middle" fill="#825f3c" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">LANG</text>
   <text x="334" y="159.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">CSS / Dart / GDScript / HTML / JS / Python / SQL</text>
   <line x1="272" y1="173" x2="824" y2="173" stroke="#e2e7e5" stroke-width="1"/>
 
   <!-- Row 2: APPS -->
   <rect x="272" y="180" width="48" height="20" fill="#ebefee" stroke="#cbd3d1" stroke-width="1"/>
-  <text x="296" y="193.5" text-anchor="middle" fill="#4f5856" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">APPS</text>
+  <text x="296" y="193.5" text-anchor="middle" fill="#825f3c" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">APPS</text>
   <text x="334" y="194.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">EJS / Express / Flutter / Node.js / React / Vue</text>
   <line x1="272" y1="208" x2="824" y2="208" stroke="#e2e7e5" stroke-width="1"/>
 
@@ -56,6 +56,6 @@
 
   <!-- Row 4: DATA -->
   <rect x="272" y="250" width="48" height="20" fill="#ebefee" stroke="#cbd3d1" stroke-width="1"/>
-  <text x="296" y="263.5" text-anchor="middle" fill="#4f5856" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">DATA</text>
+  <text x="296" y="263.5" text-anchor="middle" fill="#825f3c" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">DATA</text>
   <text x="334" y="264.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Docker / MongoDB / PostgreSQL</text>
 </svg>
