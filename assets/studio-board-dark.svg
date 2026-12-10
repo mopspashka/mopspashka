@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="278" viewBox="0 0 846 278" role="img" aria-label="Rodion (Corsar) — Profile Overview and Technical Stack">
   <rect x="0.5" y="0.5" width="845" height="277" rx="0" fill="#111214" stroke="#282b30" stroke-width="1"/>
-  <rect x="1" y="31" width="247" height="246" fill="#141518"/>
+  <rect x="1" y="31" width="844" height="77" fill="#141518"/>
 
   <!-- Top Header Strip -->
   <rect x="1" y="1" width="844" height="30" fill="#17181c"/>
@@ -9,17 +9,17 @@
   <text x="20" y="20" fill="#a8b0bc" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">GENERALIST · BUILDER</text>
   <text x="826" y="20" text-anchor="end" fill="#7d838d" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">APPS · SYSTEMS · GAMES</text>
 
-  <!-- Corner Marks -->
-  <path d="M 8 40 L 14 40 M 11 37 L 11 43" stroke="#4f5661" stroke-width="0.9"/>
-  <path d="M 832 40 L 838 40 M 835 37 L 835 43" stroke="#4f5661" stroke-width="0.9"/>
-  <path d="M 8 268 L 14 268 M 11 265 L 11 271" stroke="#5e4d3c" stroke-width="0.9"/>
-  <path d="M 832 268 L 838 268 M 835 265 L 835 271" stroke="#5e4d3c" stroke-width="0.9"/>
+  <!-- Square Corner Brackets -->
+  <path d="M 8 43 L 8 38 L 13 38" fill="none" stroke="#4f5661" stroke-width="1"/>
+  <path d="M 838 43 L 838 38 L 833 38" fill="none" stroke="#4f5661" stroke-width="1"/>
+  <path d="M 8 265 L 8 270 L 13 270" fill="none" stroke="#5e4d3c" stroke-width="1"/>
+  <path d="M 838 265 L 838 270 L 833 270" fill="none" stroke="#5e4d3c" stroke-width="1"/>
 
   <line x1="248" y1="31" x2="248" y2="277" stroke="#25282e" stroke-width="1"/>
   <line x1="1" y1="108" x2="845" y2="108" stroke="#25282e" stroke-width="1"/>
 
   <text x="22" y="68" fill="#e6e9ee" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0.4">Rodion</text>
-  <text x="22" y="89" fill="#818792" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6">@mopspashka · Corsar</text>
+  <text x="22" y="89" fill="#818792" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.4">Corsar [@mopspashka]</text>
 
   <text x="272" y="65" fill="#cdd2da" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Generalist developer who learns by building — from cross-platform</text>
   <text x="272" y="87" fill="#cdd2da" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">apps and anti-fraud systems to indie games and cybersecurity.</text>
