@@ -1,59 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="278" viewBox="0 0 846 278" role="img" aria-label="Rodion (Corsar) — Profile Overview and Technical Stack">
   <!-- Main Frame & Subtle Tonal Split -->
-  <rect x="0.5" y="0.5" width="845" height="277" rx="0" fill="#f7f8fa" stroke="#d0d4dc" stroke-width="1"/>
-  <rect x="1" y="31" width="247" height="246" fill="#f1f3f6"/>
+  <rect x="0.5" y="0.5" width="845" height="277" rx="0" fill="#f7f8f7" stroke="#cfd6d4" stroke-width="1"/>
+  <rect x="1" y="31" width="247" height="246" fill="#f1f4f3"/>
 
   <!-- Top Quiet Header Strip -->
-  <rect x="1" y="1" width="844" height="30" fill="#eceef2"/>
-  <line x1="1" y1="31" x2="845" y2="31" stroke="#d4d8e0" stroke-width="1"/>
-  <text x="20" y="20" fill="#5b616e" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">RODION / CORSAR</text>
-  <text x="826" y="20" text-anchor="end" fill="#7c828f" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">APPS · SYSTEMS · GAMES</text>
+  <rect x="1" y="1" width="844" height="30" fill="#ebefee"/>
+  <rect x="1" y="1" width="247" height="1.8" fill="#466b63"/>
+  <rect x="248" y="1" width="597" height="1.8" fill="#825f3c" opacity="0.75"/>
+  <line x1="1" y1="31" x2="845" y2="31" stroke="#d2d9d7" stroke-width="1"/>
+  <text x="20" y="20" fill="#466b63" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">RODION / CORSAR</text>
+  <text x="826" y="20" text-anchor="end" fill="#6f7977" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">APPS · SYSTEMS · GAMES</text>
 
   <!-- Subtle Corner Crosshair Registration Marks -->
-  <path d="M 8 40 L 14 40 M 11 37 L 11 43" stroke="#bcc2cd" stroke-width="0.9"/>
-  <path d="M 832 40 L 838 40 M 835 37 L 835 43" stroke="#bcc2cd" stroke-width="0.9"/>
-  <path d="M 8 268 L 14 268 M 11 265 L 11 271" stroke="#bcc2cd" stroke-width="0.9"/>
-  <path d="M 832 268 L 838 268 M 835 265 L 835 271" stroke="#bcc2cd" stroke-width="0.9"/>
+  <path d="M 8 40 L 14 40 M 11 37 L 11 43" stroke="#99b3ac" stroke-width="0.9"/>
+  <path d="M 832 40 L 838 40 M 835 37 L 835 43" stroke="#baa38b" stroke-width="0.9"/>
+  <path d="M 8 268 L 14 268 M 11 265 L 11 271" stroke="#99b3ac" stroke-width="0.9"/>
+  <path d="M 832 268 L 838 268 M 835 265 L 835 271" stroke="#baa38b" stroke-width="0.9"/>
 
   <!-- Structural Grid Rules -->
-  <line x1="248" y1="31" x2="248" y2="277" stroke="#d4d8e0" stroke-width="1"/>
-  <line x1="1" y1="108" x2="845" y2="108" stroke="#d4d8e0" stroke-width="1"/>
+  <line x1="248" y1="31" x2="248" y2="277" stroke="#d2d9d7" stroke-width="1"/>
+  <line x1="1" y1="108" x2="845" y2="108" stroke="#d2d9d7" stroke-width="1"/>
 
   <!-- Upper Left: Identity -->
-  <text x="22" y="68" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0.4">Rodion</text>
-  <text x="22" y="89" fill="#6c727f" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6">@mopspashka · Corsar</text>
+  <text x="22" y="68" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0.4">Rodion</text>
+  <text x="22" y="89" fill="#646e6c" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6">@mopspashka · Corsar</text>
 
   <!-- Upper Right: Quiet Bio -->
-  <text x="272" y="65" fill="#262a32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Generalist developer who learns by building — from cross-platform</text>
-  <text x="272" y="87" fill="#262a32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">apps and anti-fraud systems to indie games and cybersecurity.</text>
+  <text x="272" y="65" fill="#242a29" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Generalist developer who learns by building — from cross-platform</text>
+  <text x="272" y="87" fill="#242a29" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">apps and anti-fraud systems to indie games and cybersecurity.</text>
 
   <!-- Lower Left: Learning -->
-  <text x="22" y="132" fill="#737985" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.5">LEARNING</text>
-  <text x="22" y="159.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Rust</text>
+  <text x="22" y="132" fill="#466b63" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.5">LEARNING</text>
+  <text x="22" y="159.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Rust</text>
 
   <!-- Lower Right: Technical Stack -->
-  <text x="272" y="132" fill="#737985" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.5">TECHNICAL STACK</text>
+  <text x="272" y="132" fill="#825f3c" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.5">TECHNICAL STACK</text>
 
   <!-- Row 1: LANG -->
-  <rect x="272" y="145" width="48" height="20" fill="#eceef2" stroke="#cfd4dc" stroke-width="1"/>
-  <text x="296" y="158.5" text-anchor="middle" fill="#4f5561" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">LANG</text>
-  <text x="334" y="159.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">CSS / Dart / GDScript / HTML / JS / Python / SQL</text>
-  <line x1="272" y1="173" x2="824" y2="173" stroke="#e4e7ec" stroke-width="1"/>
+  <rect x="272" y="145" width="48" height="20" fill="#ebefee" stroke="#cbd3d1" stroke-width="1"/>
+  <text x="296" y="158.5" text-anchor="middle" fill="#466b63" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">LANG</text>
+  <text x="334" y="159.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">CSS / Dart / GDScript / HTML / JS / Python / SQL</text>
+  <line x1="272" y1="173" x2="824" y2="173" stroke="#e2e7e5" stroke-width="1"/>
 
   <!-- Row 2: APPS -->
-  <rect x="272" y="180" width="48" height="20" fill="#eceef2" stroke="#cfd4dc" stroke-width="1"/>
-  <text x="296" y="193.5" text-anchor="middle" fill="#4f5561" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">APPS</text>
-  <text x="334" y="194.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">EJS / Express / Flutter / Node.js / React / Vue</text>
-  <line x1="272" y1="208" x2="824" y2="208" stroke="#e4e7ec" stroke-width="1"/>
+  <rect x="272" y="180" width="48" height="20" fill="#ebefee" stroke="#cbd3d1" stroke-width="1"/>
+  <text x="296" y="193.5" text-anchor="middle" fill="#4f5856" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">APPS</text>
+  <text x="334" y="194.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">EJS / Express / Flutter / Node.js / React / Vue</text>
+  <line x1="272" y1="208" x2="824" y2="208" stroke="#e2e7e5" stroke-width="1"/>
 
   <!-- Row 3: GAME -->
-  <rect x="272" y="215" width="48" height="20" fill="#eceef2" stroke="#cfd4dc" stroke-width="1"/>
-  <text x="296" y="228.5" text-anchor="middle" fill="#4f5561" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">GAME</text>
-  <text x="334" y="229.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Godot / Pygame / Unity</text>
-  <line x1="272" y1="243" x2="824" y2="243" stroke="#e4e7ec" stroke-width="1"/>
+  <rect x="272" y="215" width="48" height="20" fill="#ebefee" stroke="#cbd3d1" stroke-width="1"/>
+  <text x="296" y="228.5" text-anchor="middle" fill="#825f3c" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">GAME</text>
+  <text x="334" y="229.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Godot / Pygame / Unity</text>
+  <line x1="272" y1="243" x2="824" y2="243" stroke="#e2e7e5" stroke-width="1"/>
 
   <!-- Row 4: DATA -->
-  <rect x="272" y="250" width="48" height="20" fill="#eceef2" stroke="#cfd4dc" stroke-width="1"/>
-  <text x="296" y="263.5" text-anchor="middle" fill="#4f5561" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">DATA</text>
-  <text x="334" y="264.5" fill="#181a1f" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Docker / MongoDB / PostgreSQL</text>
+  <rect x="272" y="250" width="48" height="20" fill="#ebefee" stroke="#cbd3d1" stroke-width="1"/>
+  <text x="296" y="263.5" text-anchor="middle" fill="#4f5856" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">DATA</text>
+  <text x="334" y="264.5" fill="#181d1c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Docker / MongoDB / PostgreSQL</text>
 </svg>
