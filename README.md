@@ -1,17 +1,19 @@
 <p>
-  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/studio-tg-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/studio-tg-light.svg?v=4"><img src="assets/studio-tg-dark.svg?v=4" width="232" alt="Telegram @mopspashka"></picture></a>
+  <a href="https://t.me/mopspashka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/studio-tg-dark.svg?v=5"><source media="(prefers-color-scheme: light)" srcset="assets/studio-tg-light.svg?v=5"><img src="assets/studio-tg-dark.svg?v=5" width="232" alt="Telegram @mopspashka"></picture></a>
   &nbsp;
-  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/studio-mail-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/studio-mail-light.svg?v=4"><img src="assets/studio-mail-dark.svg?v=4" width="308" alt="Email denratnegeiten@tutamail.com"></picture></a>
+  <a href="mailto:denratnegeiten@tutamail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/studio-mail-dark.svg?v=5"><source media="(prefers-color-scheme: light)" srcset="assets/studio-mail-light.svg?v=5"><img src="assets/studio-mail-dark.svg?v=5" width="308" alt="Email denratnegeiten@tutamail.com"></picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/studio-board-dark.svg?v=11">
-    <source media="(prefers-color-scheme: light)" srcset="assets/studio-board-light.svg?v=11">
-    <img src="assets/studio-board-dark.svg?v=11" width="846" alt="Rodion (Corsar) — Profile Overview and Technical Stack">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/studio-board-dark.svg?v=12">
+    <source media="(prefers-color-scheme: light)" srcset="assets/studio-board-light.svg?v=12">
+    <img src="assets/studio-board-dark.svg?v=12" width="846" alt="Rodion (Corsar) — Profile Overview and Technical Stack">
   </picture>
 </p>
 
-**Currently Working On**<br>
-[Zero-Frequency](https://github.com/mopspashka/Zero-Frequency)<br>
-[SHUSH](https://github.com/mopspashka/SHUSH)
+**Currently Working On**
+
+<p align="center">
+  <a href="https://github.com/mopspashka/Pyure"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pyure-dark.svg?v=1"><source media="(prefers-color-scheme: light)" srcset="assets/project-pyure-light.svg?v=1"><img src="assets/project-pyure-dark.svg?v=1" width="418" alt="Pyure — Minimalist offline audio player for Android & desktop"></picture></a>&nbsp;&nbsp;<a href="https://github.com/mopspashka/Zero-Frequency"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-zero-frequency-dark.svg?v=1"><source media="(prefers-color-scheme: light)" srcset="assets/project-zero-frequency-light.svg?v=1"><img src="assets/project-zero-frequency-dark.svg?v=1" width="418" alt="Zero-Frequency — 2D narrative horror quest with a dual-world watch"></picture></a>
+</p>
